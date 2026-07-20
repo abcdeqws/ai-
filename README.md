@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📈 如意每日金股分析系统（RuyiDailyStockAnalysis）
+# 📈 如意金股（RuyiDailyStockAnalysis）
 
 [![GitHub stars](https://img.shields.io/github/stars/ZhuLinsen/daily_stock_analysis?style=social)](https://github.com/ZhuLinsen/daily_stock_analysis/stargazers)
 [![CI](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml)
@@ -288,7 +288,7 @@ python main.py --webui-only
 
 ## 📄 License
 
-[MIT License](LICENSE) © 2026 ZhuLinsen
+[MIT License](LICENSE) © 2026 张大鹏
 
 欢迎在二次开发或引用时注明本仓库来源，感谢支持项目持续维护。
 

@@ -538,7 +538,7 @@ class TestFeishuSender(unittest.TestCase):
         call = mock_raw.call_args
         self.assertEqual(call[0][1], "interactive")  # msg_type
         card = json.loads(call[0][2])
-        self.assertEqual(card["header"]["title"]["content"], "股票智能分析报告")
+        self.assertEqual(card["header"]["title"]["content"], "如意金股分析报告")
         self.assertEqual(card["elements"][0]["text"]["tag"], "lark_md")
         self.assertIn("**bold**", card["elements"][0]["text"]["content"])
 

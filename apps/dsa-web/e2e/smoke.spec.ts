@@ -63,8 +63,8 @@ test.describe('web smoke', () => {
     await page.waitForLoadState('domcontentloaded');
 
     // Check for branding
-    await expect(page.getByText('DAILY STOCK').first()).toBeVisible();
-    await expect(page.getByText('Analysis Engine')).toBeVisible();
+    await expect(page.getByText('如意金股').first()).toBeVisible();
+    await expect(page.getByText('RuyiDailyStockAnalysis')).toBeVisible();
 
     // Check for password input
     await expect(page.locator('#password')).toBeVisible();

@@ -1,8 +1,9 @@
 import type React from 'react';
 import { useState, useEffect } from 'react';
 import { motion, useMotionValue, useTransform, useSpring } from "motion/react";
-import { Lock, Loader2, Cpu, TrendingUp, Network, ShieldCheck } from "lucide-react";
+import { Lock, Loader2, Network, ShieldCheck } from "lucide-react";
 import { Button, Input, ParticleBackground } from '../components/common';
+import { BrandMark } from '../components/brand/BrandMark';
 import { UiLanguageToggle } from '../components/i18n/UiLanguageToggle';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import type { ParsedApiError } from '../api/error';
@@ -116,19 +117,17 @@ const LoginPage: React.FC = () => {
             className="pointer-events-none absolute -top-[20vh] -z-10 opacity-80"
           >
             <div className="relative flex h-[120vh] w-[120vh] items-center justify-center rounded-full border border-[var(--login-accent-soft)] bg-gradient-to-br from-[var(--login-accent-soft)] to-[hsl(214_100%_20%_/_0.18)] shadow-[inset_0_0_200px_var(--login-accent-glow)] blur-[4px]">
-              <Cpu className="h-[70vh] w-[70vh] text-[hsl(200_80%_22%_/_0.4)] brightness-50" />
-              <TrendingUp className="absolute h-[25vh] w-[25vh] translate-x-[15vh] translate-y-[15vh] text-emerald-900/30 brightness-50" />
+              <img src="/brand/icon.svg" alt="" className="h-[40vh] w-[40vh] opacity-40 brightness-50" />
             </div>
           </motion.div>
 
           <div className="mt-8 flex flex-col items-center">
-            <h2 className="text-4xl font-extrabold tracking-tighter text-[var(--login-text-primary)] sm:text-6xl">
-              <span className="bg-gradient-to-r from-[var(--login-text-primary)] via-[var(--login-text-primary)] to-[var(--login-text-secondary)] bg-clip-text text-transparent">DAILY </span>
-              <span className="bg-gradient-to-r from-[var(--login-brand-start)] to-[var(--login-brand-end)] bg-clip-text text-transparent drop-shadow-[0_0_20px_var(--login-accent-glow)]">STOCK</span>
-            </h2>
-            <h3 className="mt-1 text-xl font-bold uppercase tracking-[0.5em] text-[var(--login-text-muted)]">
-              Analysis Engine
-            </h3>
+            <BrandMark
+              size="lg"
+              showWordmark
+              className="flex-col gap-4 text-center"
+              wordmarkClassName="text-center [&_p:first-child]:bg-gradient-to-r [&_p:first-child]:from-[var(--login-brand-start)] [&_p:first-child]:to-[var(--login-brand-end)] [&_p:first-child]:bg-clip-text [&_p:first-child]:text-transparent [&_p:first-child]:text-4xl [&_p:first-child]:font-extrabold [&_p:first-child]:tracking-tighter sm:[&_p:first-child]:text-6xl [&_p:last-child]:mt-2 [&_p:last-child]:text-xl [&_p:last-child]:font-bold [&_p:last-child]:tracking-[0.2em] [&_p:last-child]:text-[var(--login-text-muted)]"
+            />
           </div>
 
           <motion.div 
@@ -256,7 +255,7 @@ const LoginPage: React.FC = () => {
           transition={{ delay: 0.6 }}
           className="mt-8 text-center font-mono text-xs uppercase tracking-wider text-[var(--login-text-muted)]"
         >
-          Secure Connection Established via DSA-V3-TLS
+          如意金股 · RuyiDailyStockAnalysis · 张大鹏
         </motion.p>
       </div>
 
